@@ -1393,6 +1393,9 @@
       }
       const manifest = await response.json();
       state.manifest = manifest;
+      if (manifest.version && !state.cacheBust) {
+        state.cacheBust = String(manifest.version);
+      }
 
       if (manifest.title) {
         el.projectTitle.textContent = manifest.title;

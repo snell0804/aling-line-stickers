@@ -1,7 +1,7 @@
 {
   "title": "阿伶 LINE 貼圖系列",
   "subtitle": "1 張封面貼圖 + 40 張日常文字貼圖（附聊天室標籤圖）",
-  "version": "1.0",
+  "version": "1.1",
   "specs": {
     "cover": { "width": 240, "height": 240, "format": "PNG (透明背景)" },
     "tab": { "width": 96, "height": 74, "format": "PNG (透明背景)" },
@@ -54,14 +54,14 @@
     { "id": "15", "filename": "15.png", "path": "stickers/15.png", "text": "等等伶！", "category": "回覆確認", "description": "急忙小跑步揮手喊等等我" },
     { "id": "16", "filename": "16.png", "path": "stickers/16.png", "text": "等伶一下", "category": "回覆確認", "description": "坐在長椅上拿著懷錶耐心等待" },
 
-    { "id": "17", "filename": "17.png", "path": "stickers/17.png", "text": "謝伶啦！", "category": "感謝撒嬌", "description": "雙手合十微笑滿滿愛心道謝" },
-    { "id": "18", "filename": "18.png", "path": "stickers/18.png", "text": "伶謝謝你", "category": "感謝撒嬌", "description": "雙手捧著粉紅愛心真誠感謝" },
+    { "id": "17", "filename": "17.png", "path": "stickers/17.png", "text": "謝謝您", "category": "感謝撒嬌", "description": "雙手合十微笑滿滿愛心道謝" },
+    { "id": "18", "filename": "18.png", "path": "stickers/18.png", "text": "給你愛", "category": "感謝撒嬌", "description": "雙手捧著粉紅愛心送上滿滿愛意" },
     { "id": "19", "filename": "19.png", "path": "stickers/19.png", "text": "伶辛苦了！", "category": "感謝撒嬌", "description": "端著熱騰騰的飲品貼心慰勞" },
-    { "id": "20", "filename": "20.png", "path": "stickers/20.png", "text": "伶拍謝啦", "category": "感謝撒嬌", "description": "害羞摸頭流汗不好意思道歉" },
+    { "id": "20", "filename": "20.png", "path": "stickers/20.png", "text": "不好意思", "category": "感謝撒嬌", "description": "害羞摸頭流汗不好意思道歉" },
     { "id": "21", "filename": "21.png", "path": "stickers/21.png", "text": "伶求求你嘛", "category": "感謝撒嬌", "description": "水汪汪大眼睛雙手合十拜託" },
     { "id": "22", "filename": "22.png", "path": "stickers/22.png", "text": "伶要抱抱！", "category": "感謝撒嬌", "description": "張開雙臂撒嬌討抱抱" },
     { "id": "23", "filename": "23.png", "path": "stickers/23.png", "text": "伶超愛你", "category": "感謝撒嬌", "description": "愛心眼抱著大大紅愛心告白" },
-    { "id": "24", "filename": "24.png", "path": "stickers/24.png", "text": "比心心♥", "category": "感謝撒嬌", "description": "雙手比出小手指愛心閃亮亮" },
+    { "id": "24", "filename": "24.png", "path": "stickers/24.png", "text": "愛心💗", "category": "感謝撒嬌", "description": "雙手比出小手指愛心閃亮亮" },
 
     { "id": "25", "filename": "25.png", "path": "stickers/25.png", "text": "伶笑死", "category": "情緒反應", "description": "捧腹大笑笑到流眼淚" },
     { "id": "26", "filename": "26.png", "path": "stickers/26.png", "text": "伶超開心！", "category": "情緒反應", "description": "高興跳起來閃閃發光慶祝" },

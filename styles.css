@@ -980,16 +980,16 @@ kbd {
   padding: 20px;
 }
 
-/* Four inspection background modes */
-[data-bg="line-blue"] {
+/* Four inspection background modes (exclude toolbar/lightbox .bg-chip buttons) */
+:not(.bg-chip)[data-bg="line-blue"] {
   background-color: #7494c0;
 }
 
-[data-bg="line-dark"] {
+:not(.bg-chip)[data-bg="line-dark"] {
   background-color: #1b1e24;
 }
 
-[data-bg="checker"] {
+:not(.bg-chip)[data-bg="checker"] {
   background-color: #ffffff;
   background-image:
     linear-gradient(45deg, #dce2ea 25%, transparent 25%),
@@ -1000,7 +1000,7 @@ kbd {
   background-position: 0 0, 0 8px, 8px -8px, -8px 0;
 }
 
-[data-bg="white"] {
+:not(.bg-chip)[data-bg="white"] {
   background-color: #ffffff;
   border-color: var(--border-subtle);
 }

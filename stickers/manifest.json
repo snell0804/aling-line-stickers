@@ -1,0 +1,84 @@
+{
+  "title": "阿伶 LINE 貼圖系列",
+  "subtitle": "1 張封面貼圖 + 40 張日常文字貼圖（附聊天室標籤圖）",
+  "version": "1.0",
+  "specs": {
+    "cover": { "width": 240, "height": 240, "format": "PNG (透明背景)" },
+    "tab": { "width": 96, "height": 74, "format": "PNG (透明背景)" },
+    "sticker": { "width": 370, "height": 320, "format": "PNG (透明背景)" }
+  },
+  "cover": {
+    "id": "main",
+    "filename": "main.png",
+    "path": "stickers/main.png",
+    "text": "阿伶登場！",
+    "category": "封面貼圖",
+    "width": 240,
+    "height": 240,
+    "description": "封面主圖：阿伶開心比耶揮手打招呼（240×240 LINE 封面規格）"
+  },
+  "tab": {
+    "id": "tab",
+    "filename": "tab.png",
+    "path": "stickers/tab.png",
+    "text": "聊天室標籤圖",
+    "category": "標籤圖",
+    "width": 96,
+    "height": 74,
+    "description": "LINE 聊天室選單小圖示（96×74 規格）"
+  },
+  "categories": [
+    "全部",
+    "日常打招呼",
+    "回覆確認",
+    "感謝撒嬌",
+    "情緒反應",
+    "生活加油"
+  ],
+  "stickers": [
+    { "id": "01", "filename": "01.png", "path": "stickers/01.png", "text": "伶早安", "category": "日常打招呼", "description": "伸懶腰元氣滿滿跟太陽打招呼" },
+    { "id": "02", "filename": "02.png", "path": "stickers/02.png", "text": "伶晚安", "category": "日常打招呼", "description": "穿著睡衣抱著月亮抱枕道晚安" },
+    { "id": "03", "filename": "03.png", "path": "stickers/03.png", "text": "伶想睡了", "category": "日常打招呼", "description": "戴著星星眼罩蓋被子準備睡覺" },
+    { "id": "04", "filename": "04.png", "path": "stickers/04.png", "text": "伶來了！", "category": "日常打招呼", "description": "開心奔跑趕來的可愛模樣" },
+    { "id": "05", "filename": "05.png", "path": "stickers/05.png", "text": "伶先走囉", "category": "日常打招呼", "description": "拎著小提袋揮手告別先離開" },
+    { "id": "06", "filename": "06.png", "path": "stickers/06.png", "text": "伶掰掰！", "category": "日常打招呼", "description": "揹著粉紅後背包開心揮手掰掰" },
+    { "id": "07", "filename": "07.png", "path": "stickers/07.png", "text": "伶愛睏了", "category": "日常打招呼", "description": "戴著可愛藍色條紋睡帽打哈欠想睡覺" },
+    { "id": "08", "filename": "08.png", "path": "stickers/08.png", "text": "伶想想...", "category": "日常打招呼", "description": "手托下巴認真歪頭思考中" },
+
+    { "id": "09", "filename": "09.png", "path": "stickers/09.png", "text": "伶OK！", "category": "回覆確認", "description": "俏皮眨眼比出 OK 手勢" },
+    { "id": "10", "filename": "10.png", "path": "stickers/10.png", "text": "伶好喔！", "category": "回覆確認", "description": "豎起大拇指閃閃發光答應" },
+    { "id": "11", "filename": "11.png", "path": "stickers/11.png", "text": "伶收到！", "category": "回覆確認", "description": "帥氣敬禮表示確實收到" },
+    { "id": "12", "filename": "12.png", "path": "stickers/12.png", "text": "伶給讚！", "category": "回覆確認", "description": "雙手比讚搭配彩帶歡呼" },
+    { "id": "13", "filename": "13.png", "path": "stickers/13.png", "text": "沒問題！", "category": "回覆確認", "description": "自信眨眼比耶包在我身上" },
+    { "id": "14", "filename": "14.png", "path": "stickers/14.png", "text": "伶不要！！", "category": "回覆確認", "description": "雙手交叉比叉叉堅決拒絕" },
+    { "id": "15", "filename": "15.png", "path": "stickers/15.png", "text": "等等伶！", "category": "回覆確認", "description": "急忙小跑步揮手喊等等我" },
+    { "id": "16", "filename": "16.png", "path": "stickers/16.png", "text": "等伶一下", "category": "回覆確認", "description": "坐在長椅上拿著懷錶耐心等待" },
+
+    { "id": "17", "filename": "17.png", "path": "stickers/17.png", "text": "謝伶啦！", "category": "感謝撒嬌", "description": "雙手合十微笑滿滿愛心道謝" },
+    { "id": "18", "filename": "18.png", "path": "stickers/18.png", "text": "伶謝謝你", "category": "感謝撒嬌", "description": "雙手捧著粉紅愛心真誠感謝" },
+    { "id": "19", "filename": "19.png", "path": "stickers/19.png", "text": "伶辛苦了！", "category": "感謝撒嬌", "description": "端著熱騰騰的飲品貼心慰勞" },
+    { "id": "20", "filename": "20.png", "path": "stickers/20.png", "text": "伶拍謝啦", "category": "感謝撒嬌", "description": "害羞摸頭流汗不好意思道歉" },
+    { "id": "21", "filename": "21.png", "path": "stickers/21.png", "text": "伶求求你嘛", "category": "感謝撒嬌", "description": "水汪汪大眼睛雙手合十拜託" },
+    { "id": "22", "filename": "22.png", "path": "stickers/22.png", "text": "伶要抱抱！", "category": "感謝撒嬌", "description": "張開雙臂撒嬌討抱抱" },
+    { "id": "23", "filename": "23.png", "path": "stickers/23.png", "text": "伶超愛你", "category": "感謝撒嬌", "description": "愛心眼抱著大大紅愛心告白" },
+    { "id": "24", "filename": "24.png", "path": "stickers/24.png", "text": "比心心♥", "category": "感謝撒嬌", "description": "雙手比出小手指愛心閃亮亮" },
+
+    { "id": "25", "filename": "25.png", "path": "stickers/25.png", "text": "伶笑死", "category": "情緒反應", "description": "捧腹大笑笑到流眼淚" },
+    { "id": "26", "filename": "26.png", "path": "stickers/26.png", "text": "伶超開心！", "category": "情緒反應", "description": "高興跳起來閃閃發光慶祝" },
+    { "id": "27", "filename": "27.png", "path": "stickers/27.png", "text": "伶嚇一跳", "category": "情緒反應", "description": "雙手捧臉驚訝瞪大眼睛" },
+    { "id": "28", "filename": "28.png", "path": "stickers/28.png", "text": "驚呆伶了", "category": "情緒反應", "description": "目瞪口呆下巴掉下來的震撼表情" },
+    { "id": "29", "filename": "29.png", "path": "stickers/29.png", "text": "伶真假？", "category": "情緒反應", "description": "一臉難以置信懷疑真假" },
+    { "id": "30", "filename": "30.png", "path": "stickers/30.png", "text": "伶不懂", "category": "情緒反應", "description": "歪頭抓頭滿頭問號想不透" },
+    { "id": "31", "filename": "31.png", "path": "stickers/31.png", "text": "氣死伶了", "category": "情緒反應", "description": "氣噗噗兩邊冒煙雙手叉胸" },
+    { "id": "32", "filename": "32.png", "path": "stickers/32.png", "text": "向伶道歉！", "category": "情緒反應", "description": "鼓起雙頰傲嬌生氣要求道歉" },
+    { "id": "33", "filename": "33.png", "path": "stickers/33.png", "text": "阿伶哭哭", "category": "情緒反應", "description": "委屈抹眼淚吸鼻涕大哭" },
+    { "id": "34", "filename": "34.png", "path": "stickers/34.png", "text": "伶好難過", "category": "情緒反應", "description": "頭頂烏雲下雨孤單坐著難過" },
+
+    { "id": "35", "filename": "35.png", "path": "stickers/35.png", "text": "阿伶無力", "category": "生活加油", "description": "趴在地上靈魂出竅電力耗盡" },
+    { "id": "36", "filename": "36.png", "path": "stickers/36.png", "text": "伶思考中...", "category": "生活加油", "description": "敲著筆電腦袋齒輪高速運轉" },
+    { "id": "37", "filename": "37.png", "path": "stickers/37.png", "text": "伶加油！", "category": "生活加油", "description": "綁起藍色頭帶握拳熱血應援" },
+    { "id": "38", "filename": "38.png", "path": "stickers/38.png", "text": "伶認真了！", "category": "生活加油", "description": "背後燃起熊熊鬥志火焰眼神堅定" },
+    { "id": "39", "filename": "39.png", "path": "stickers/39.png", "text": "伶好餓喔", "category": "生活加油", "description": "拿著空碗和筷子肚子咕嚕咕嚕叫" },
+    { "id": "40", "filename": "40.png", "path": "stickers/40.png", "text": "超棒的！", "category": "生活加油", "description": "眨眼比讚配滿天金星閃閃誇獎" }
+  ]
+}
